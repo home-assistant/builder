@@ -8,6 +8,7 @@ template: |
 
 categories:
   - title: Dependencies
-    labels:
-      - dependencies
+    when:
+      labels:
+        - dependencies
     collapse-after: 0
